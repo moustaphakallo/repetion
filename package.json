@@ -1,0 +1,8 @@
+{
+  "name": "pocketshop-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix pocketshop run dev",
+    "build": "npm --prefix pocketshop run build"
+  }
+}
