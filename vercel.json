@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm --prefix pocketshop install",
+  "buildCommand": "npm --prefix pocketshop run build",
+  "outputDirectory": "pocketshop/client/dist",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api/index?path=/:path*"
+    }
+  ]
+}
